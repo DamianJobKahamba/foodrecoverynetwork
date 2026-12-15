@@ -1,0 +1,13 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Region: Southeast vs Northeast,0.784,0.445,1.381,0.3993
+Region: Midwest vs Northeast,1.678,0.904,3.115,0.101
+Region: West vs Northeast,1.156,0.643,2.08,0.6273
+Region: South-central vs Northeast,1.523,0.791,2.931,0.2083
+Campus type: Small private vs Large public,0.94,0.565,1.564,0.8114
+Campus type: Community college vs Large public,0.251,0.142,0.445,0.0
+Campus type: Regional university vs Large public,0.651,0.365,1.161,0.146
+Partner setup: Dining hall + events vs Dining hall only,1.656,1.034,2.653,0.0359
+Partner setup: Food-bank partner vs Dining hall only,1.469,0.868,2.485,0.1518
+Recoveries last year (per +1 SD = 23.7 pickups),2.041,1.633,2.551,0.0
+Active student leads (per +1 SD = 2.0 people),2.002,1.604,2.499,0.0
+Chapter age (per +1 SD = 2.3 years),1.093,0.894,1.338,0.3856

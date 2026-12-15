@@ -1,0 +1,701 @@
+record_id,period,region,campus,partner,recoveries,student_leads,chapter_age,active_next_year
+1,May 2026,Northeast,Small private,Dining hall only,41,2,5,1
+2,Sep 2026,South-central,Community college,Dining hall + events,0,5,6,1
+3,Sep 2025,Northeast,Regional university,Dining hall only,0,1,4,1
+4,May 2026,Northeast,Regional university,Dining hall only,74,3,5,1
+5,Jul 2025,Northeast,Large public,Dining hall only,56,9,0,1
+6,Jun 2025,Midwest,Large public,Dining hall + events,43,6,2,1
+7,May 2025,Southeast,Regional university,Food-bank partner,62,1,3,1
+8,Apr 2025,Midwest,Large public,Dining hall + events,0,7,2,1
+9,Apr 2026,South-central,Community college,Dining hall + events,32,2,4,0
+10,Oct 2025,Northeast,Small private,Dining hall only,63,4,0,0
+11,May 2025,Northeast,Regional university,Dining hall + events,40,2,0,0
+12,Jul 2026,Midwest,Small private,Dining hall only,59,4,8,1
+13,Aug 2025,South-central,Large public,Dining hall + events,10,3,3,1
+14,Jun 2026,South-central,Large public,Dining hall only,15,8,3,1
+15,Sep 2025,West,Small private,Dining hall only,57,4,6,1
+16,Oct 2025,West,Regional university,Dining hall only,20,3,2,1
+17,Dec 2026,Southeast,Large public,Dining hall only,72,3,0,0
+18,Apr 2026,South-central,Large public,Dining hall only,77,5,1,1
+19,Jun 2025,West,Small private,Dining hall + events,0,4,6,1
+20,Aug 2026,West,Large public,Dining hall only,28,4,7,0
+21,Sep 2025,Southeast,Small private,Food-bank partner,48,5,2,1
+22,Feb 2025,Northeast,Large public,Dining hall only,58,2,4,1
+23,Sep 2025,Midwest,Small private,Food-bank partner,0,5,6,1
+24,Jan 2026,Northeast,Community college,Food-bank partner,30,5,4,1
+25,Jul 2026,Northeast,Small private,Dining hall only,69,6,5,1
+26,Jul 2026,Northeast,Small private,Dining hall only,48,2,2,1
+27,Sep 2026,Midwest,Regional university,Dining hall only,14,2,5,0
+28,Aug 2026,Midwest,Large public,Dining hall only,82,3,3,1
+29,Jul 2026,Midwest,Regional university,Dining hall only,55,5,3,1
+30,Jun 2025,South-central,Small private,Dining hall + events,41,1,4,0
+31,Nov 2026,Northeast,Small private,Dining hall only,20,0,5,1
+32,Dec 2025,West,Small private,Dining hall only,48,4,1,1
+33,May 2025,West,Regional university,Dining hall + events,21,6,7,1
+34,Sep 2025,Southeast,Small private,Dining hall + events,49,6,6,1
+35,Sep 2025,Southeast,Regional university,Dining hall + events,8,2,9,1
+36,Jul 2025,Midwest,Large public,Dining hall only,32,5,3,1
+37,Jun 2026,Southeast,Large public,Food-bank partner,68,5,6,1
+38,Aug 2026,Southeast,Small private,Dining hall only,19,5,4,1
+39,Mar 2026,Midwest,Large public,Dining hall + events,59,7,2,1
+40,Feb 2026,South-central,Large public,Food-bank partner,37,4,6,1
+41,Jan 2025,Northeast,Community college,Food-bank partner,8,4,0,0
+42,Feb 2026,Northeast,Community college,Food-bank partner,53,4,1,1
+43,Dec 2026,West,Large public,Food-bank partner,0,4,4,1
+44,Jul 2025,West,Large public,Dining hall only,24,3,4,0
+45,Dec 2025,South-central,Large public,Dining hall only,0,1,5,1
+46,May 2026,South-central,Small private,Dining hall only,61,5,7,0
+47,Aug 2025,Northeast,Regional university,Dining hall only,44,4,3,0
+48,Feb 2025,Southeast,Small private,Dining hall only,27,3,8,0
+49,Oct 2026,Northeast,Small private,Dining hall + events,78,5,0,1
+50,Dec 2026,Midwest,Large public,Dining hall + events,14,4,7,1
+51,Feb 2025,Northeast,Regional university,Dining hall + events,49,0,3,0
+52,Jan 2026,Midwest,Large public,Dining hall + events,33,0,7,1
+53,Mar 2026,Northeast,Large public,Dining hall only,49,3,4,1
+54,May 2025,South-central,Regional university,Dining hall only,36,6,3,1
+55,May 2026,Northeast,Large public,Dining hall only,56,2,0,1
+56,Dec 2025,Midwest,Small private,Dining hall + events,9,7,3,1
+57,Mar 2025,Northeast,Small private,Dining hall + events,40,5,2,1
+58,Jun 2026,Southeast,Small private,Food-bank partner,31,1,7,0
+59,Jun 2026,Northeast,Regional university,Dining hall + events,16,3,2,0
+60,Aug 2026,Midwest,Large public,Food-bank partner,43,3,5,1
+61,Oct 2025,Northeast,Regional university,Dining hall + events,52,6,5,1
+62,Sep 2026,Northeast,Small private,Dining hall + events,18,4,7,0
+63,Jan 2026,Southeast,Large public,Food-bank partner,56,5,5,1
+64,Jul 2026,West,Large public,Dining hall + events,7,3,2,1
+65,Dec 2026,Midwest,Community college,Food-bank partner,39,1,0,1
+66,Oct 2025,Southeast,Community college,Food-bank partner,47,7,5,1
+67,Jul 2025,Midwest,Small private,Dining hall only,61,2,2,0
+68,Aug 2025,West,Regional university,Dining hall only,36,3,5,1
+69,Apr 2025,Northeast,Small private,Dining hall + events,32,4,8,1
+70,May 2026,Northeast,Small private,Dining hall only,26,0,7,0
+71,Apr 2025,South-central,Large public,Food-bank partner,30,5,7,1
+72,Dec 2025,West,Large public,Dining hall only,38,2,7,1
+73,Sep 2025,West,Large public,Dining hall only,80,7,7,1
+74,Jan 2026,South-central,Small private,Dining hall + events,0,2,0,0
+75,Jan 2025,West,Large public,Dining hall only,72,3,5,1
+76,Sep 2026,Midwest,Small private,Dining hall + events,50,3,2,1
+77,Mar 2026,Northeast,Community college,Food-bank partner,47,5,6,1
+78,Mar 2025,West,Large public,Dining hall only,35,1,4,1
+79,Apr 2026,Southeast,Community college,Dining hall only,49,4,4,1
+80,Feb 2025,Northeast,Small private,Dining hall + events,23,5,5,1
+81,Dec 2025,Northeast,Large public,Dining hall only,51,4,2,0
+82,Jul 2025,South-central,Large public,Dining hall + events,55,5,5,1
+83,May 2026,Northeast,Large public,Dining hall only,37,1,7,1
+84,Oct 2025,Northeast,Community college,Dining hall + events,49,0,5,1
+85,May 2025,West,Large public,Dining hall only,53,3,5,1
+86,Aug 2025,South-central,Small private,Dining hall only,37,2,3,1
+87,Dec 2025,South-central,Small private,Dining hall + events,83,3,4,1
+88,Oct 2026,South-central,Small private,Dining hall only,55,5,6,1
+89,Apr 2026,South-central,Large public,Dining hall only,14,9,6,1
+90,Nov 2025,West,Small private,Dining hall + events,75,5,4,1
+91,May 2025,Northeast,Small private,Food-bank partner,26,7,6,1
+92,Sep 2025,Southeast,Small private,Dining hall only,6,4,2,1
+93,Jun 2026,Southeast,Regional university,Dining hall + events,23,5,4,0
+94,Oct 2025,South-central,Regional university,Food-bank partner,42,4,6,1
+95,Sep 2026,Northeast,Regional university,Food-bank partner,57,5,5,1
+96,Mar 2026,South-central,Community college,Dining hall only,53,2,5,1
+97,Dec 2025,South-central,Large public,Food-bank partner,27,4,2,1
+98,Dec 2025,Northeast,Large public,Dining hall only,64,3,5,1
+99,Aug 2025,Southeast,Small private,Dining hall + events,61,6,6,1
+100,Mar 2025,Northeast,Large public,Dining hall + events,54,6,6,1
+101,May 2025,Northeast,Large public,Dining hall only,56,2,0,1
+102,Dec 2025,Southeast,Regional university,Dining hall + events,54,3,5,1
+103,Apr 2026,Northeast,Small private,Dining hall only,67,4,5,1
+104,Jun 2026,South-central,Community college,Food-bank partner,72,4,8,1
+105,Nov 2025,Northeast,Large public,Food-bank partner,49,3,1,1
+106,Jul 2026,Midwest,Large public,Dining hall + events,45,4,1,1
+107,May 2025,Southeast,Regional university,Dining hall only,14,9,2,1
+108,Dec 2026,Northeast,Community college,Food-bank partner,48,1,5,0
+109,Jun 2025,Midwest,Regional university,Dining hall only,53,5,8,1
+110,Oct 2025,Midwest,Large public,Dining hall only,52,6,10,1
+111,Aug 2025,Midwest,Community college,Food-bank partner,4,4,3,1
+112,Sep 2026,Northeast,Large public,Dining hall only,69,0,7,1
+113,Jul 2026,Southeast,Regional university,Dining hall only,14,6,4,1
+114,Apr 2026,Midwest,Large public,Dining hall + events,23,0,0,1
+115,Apr 2026,Midwest,Small private,Dining hall only,88,3,6,1
+116,Feb 2025,Southeast,Regional university,Dining hall + events,0,7,1,1
+117,Apr 2026,West,Regional university,Food-bank partner,43,7,6,1
+118,May 2026,Midwest,Large public,Dining hall only,41,5,9,1
+119,Sep 2025,Southeast,Large public,Dining hall only,78,5,1,0
+120,Dec 2026,Midwest,Large public,Dining hall + events,91,3,4,1
+121,Jun 2026,Northeast,Small private,Dining hall only,15,2,0,1
+122,Jul 2025,Midwest,Community college,Dining hall + events,28,3,5,0
+123,May 2025,West,Small private,Dining hall + events,41,6,7,0
+124,Oct 2025,West,Small private,Dining hall only,23,6,7,1
+125,May 2025,Northeast,Large public,Food-bank partner,72,7,3,1
+126,Aug 2025,Southeast,Regional university,Dining hall only,64,4,3,1
+127,Dec 2026,Southeast,Large public,Dining hall + events,0,2,2,0
+128,Jun 2026,Southeast,Large public,Dining hall + events,15,4,11,1
+129,Oct 2025,Midwest,Large public,Food-bank partner,59,3,4,1
+130,Oct 2026,West,Community college,Dining hall only,39,3,5,1
+131,Jun 2026,West,Large public,Food-bank partner,24,1,7,1
+132,Jul 2025,West,Small private,Dining hall + events,0,4,8,1
+133,Apr 2026,South-central,Large public,Food-bank partner,31,10,5,1
+134,Oct 2025,South-central,Community college,Food-bank partner,0,5,4,1
+135,Aug 2025,Southeast,Large public,Dining hall only,18,5,3,1
+136,Aug 2026,Midwest,Large public,Dining hall only,41,1,6,1
+137,Sep 2025,Northeast,Small private,Dining hall only,59,2,7,1
+138,Oct 2026,Midwest,Small private,Dining hall only,19,5,5,1
+139,Sep 2025,West,Community college,Dining hall only,34,4,2,1
+140,Dec 2026,West,Regional university,Food-bank partner,52,6,3,1
+141,Sep 2026,West,Large public,Dining hall only,46,1,2,1
+142,Jul 2026,Southeast,Large public,Dining hall + events,75,7,3,1
+143,Nov 2025,Southeast,Regional university,Dining hall only,28,4,2,1
+144,Jun 2026,Northeast,Large public,Dining hall only,40,6,5,1
+145,Nov 2025,Southeast,Large public,Dining hall + events,11,6,4,0
+146,Jul 2025,Midwest,Small private,Dining hall only,24,8,5,1
+147,Jul 2026,West,Large public,Dining hall only,28,3,7,0
+148,Jul 2025,South-central,Large public,Dining hall only,44,4,6,1
+149,Apr 2026,South-central,Small private,Dining hall + events,43,6,1,0
+150,Sep 2025,Midwest,Regional university,Dining hall + events,80,7,1,1
+151,Jan 2026,South-central,Large public,Dining hall only,47,4,6,1
+152,Jun 2026,Northeast,Large public,Dining hall + events,60,2,6,1
+153,Sep 2026,Northeast,Community college,Food-bank partner,52,4,7,1
+154,Feb 2026,Southeast,Large public,Dining hall only,15,2,7,0
+155,Dec 2026,West,Regional university,Dining hall only,0,3,1,0
+156,Nov 2025,Northeast,Large public,Dining hall only,63,4,5,1
+157,Mar 2025,Midwest,Large public,Dining hall + events,54,2,2,1
+158,Oct 2025,South-central,Large public,Dining hall only,39,6,8,1
+159,Sep 2026,Northeast,Large public,Dining hall + events,40,4,5,1
+160,Mar 2026,South-central,Regional university,Food-bank partner,1,8,3,1
+161,Nov 2026,West,Large public,Dining hall only,108,4,6,1
+162,May 2026,Southeast,Community college,Dining hall + events,0,8,5,1
+163,Aug 2025,Northeast,Large public,Dining hall only,55,9,5,1
+164,Feb 2026,Southeast,Large public,Dining hall + events,28,3,0,1
+165,Mar 2025,Northeast,Regional university,Dining hall + events,18,0,1,0
+166,Dec 2026,South-central,Large public,Dining hall + events,49,8,0,1
+167,Dec 2026,South-central,Community college,Dining hall only,45,7,4,1
+168,Oct 2026,Southeast,Community college,Dining hall only,53,8,4,1
+169,Apr 2026,South-central,Small private,Dining hall + events,61,5,2,1
+170,Dec 2025,Midwest,Small private,Dining hall + events,11,2,9,1
+171,Jun 2026,West,Small private,Dining hall only,7,5,4,1
+172,Aug 2025,South-central,Large public,Dining hall + events,52,6,4,1
+173,Aug 2025,West,Large public,Dining hall only,15,5,0,1
+174,Nov 2025,Midwest,Small private,Dining hall only,35,4,3,1
+175,Feb 2025,Northeast,Small private,Food-bank partner,60,3,1,1
+176,Feb 2025,Northeast,Small private,Dining hall + events,49,3,0,1
+177,May 2026,South-central,Community college,Food-bank partner,0,3,2,1
+178,Jan 2026,South-central,Large public,Dining hall + events,58,4,7,1
+179,Sep 2026,West,Large public,Food-bank partner,53,1,8,1
+180,Apr 2025,Midwest,Small private,Food-bank partner,39,1,4,1
+181,May 2025,Midwest,Community college,Dining hall + events,28,8,6,1
+182,Sep 2026,Northeast,Regional university,Dining hall only,32,6,1,1
+183,Apr 2026,West,Large public,Dining hall + events,55,5,3,1
+184,Oct 2025,Southeast,Regional university,Dining hall only,40,3,4,0
+185,May 2026,Northeast,Regional university,Dining hall only,25,1,3,0
+186,Jun 2025,Southeast,Small private,Dining hall + events,32,5,4,1
+187,Oct 2025,West,Regional university,Dining hall only,101,7,3,1
+188,Nov 2025,South-central,Large public,Dining hall + events,15,7,2,1
+189,May 2026,Midwest,Large public,Dining hall only,48,3,5,1
+190,Jul 2025,Midwest,Small private,Dining hall only,65,4,2,1
+191,Oct 2026,Southeast,Small private,Dining hall only,68,6,8,1
+192,Mar 2025,Midwest,Large public,Dining hall + events,38,6,7,1
+193,Mar 2025,Midwest,Large public,Dining hall only,0,4,5,0
+194,Jan 2026,Southeast,Community college,Dining hall only,42,2,7,0
+195,Nov 2025,West,Regional university,Dining hall only,68,3,4,1
+196,Nov 2025,West,Community college,Dining hall + events,0,2,6,0
+197,May 2025,South-central,Small private,Dining hall only,36,2,0,1
+198,Jul 2025,Southeast,Community college,Food-bank partner,36,7,2,1
+199,Feb 2026,Southeast,Community college,Dining hall only,59,7,5,1
+200,Sep 2025,West,Large public,Dining hall + events,31,5,8,1
+201,Sep 2025,Northeast,Small private,Food-bank partner,15,6,6,1
+202,Aug 2025,Northeast,Community college,Food-bank partner,48,3,7,0
+203,Aug 2025,Northeast,Large public,Dining hall only,3,4,5,1
+204,Oct 2026,Southeast,Community college,Dining hall + events,22,2,2,0
+205,Dec 2025,Midwest,Large public,Dining hall only,14,7,6,1
+206,Sep 2025,Midwest,Large public,Dining hall only,56,0,5,1
+207,Mar 2026,Midwest,Large public,Dining hall only,54,5,1,1
+208,Sep 2025,Northeast,Large public,Dining hall + events,58,4,4,1
+209,Jul 2025,South-central,Regional university,Dining hall only,2,3,7,0
+210,Jul 2025,West,Small private,Dining hall only,32,5,5,1
+211,Oct 2026,Northeast,Large public,Dining hall only,92,2,4,1
+212,Aug 2026,Southeast,Regional university,Food-bank partner,5,4,4,0
+213,Apr 2025,West,Large public,Food-bank partner,68,3,5,1
+214,Apr 2026,South-central,Small private,Food-bank partner,54,6,5,1
+215,Dec 2025,Midwest,Regional university,Dining hall + events,51,5,4,1
+216,Jul 2026,Northeast,Large public,Dining hall only,0,2,5,0
+217,Aug 2025,South-central,Regional university,Dining hall only,61,0,4,0
+218,Aug 2025,Northeast,Small private,Dining hall only,48,2,4,0
+219,Apr 2026,Northeast,Large public,Dining hall only,72,1,3,1
+220,May 2025,Midwest,Small private,Dining hall + events,11,5,2,1
+221,Nov 2025,West,Community college,Food-bank partner,38,2,4,1
+222,Jun 2025,Northeast,Small private,Dining hall + events,60,1,2,1
+223,Dec 2025,Southeast,Small private,Dining hall + events,60,4,3,1
+224,Sep 2026,South-central,Small private,Dining hall + events,71,3,5,1
+225,Jun 2025,Midwest,Small private,Dining hall only,57,4,3,1
+226,Feb 2025,Southeast,Community college,Dining hall only,21,5,5,0
+227,Jan 2026,Northeast,Large public,Dining hall only,14,5,4,1
+228,Dec 2026,Northeast,Large public,Food-bank partner,54,1,1,1
+229,Dec 2025,Midwest,Regional university,Dining hall + events,41,1,5,1
+230,Dec 2025,Northeast,Community college,Food-bank partner,59,9,4,1
+231,May 2026,Northeast,Community college,Food-bank partner,36,7,10,1
+232,Apr 2026,Midwest,Small private,Dining hall + events,18,0,6,1
+233,Dec 2026,Midwest,Small private,Dining hall only,38,3,8,1
+234,Nov 2026,Midwest,Large public,Dining hall only,33,4,5,1
+235,Dec 2025,South-central,Large public,Dining hall only,32,5,2,0
+236,Aug 2026,Midwest,Large public,Dining hall + events,8,4,3,1
+237,Aug 2026,Northeast,Large public,Dining hall + events,2,2,7,0
+238,Dec 2025,Midwest,Community college,Dining hall only,44,4,6,0
+239,May 2026,South-central,Large public,Dining hall only,39,3,9,1
+240,Mar 2025,West,Regional university,Dining hall + events,50,4,3,1
+241,Oct 2026,West,Small private,Dining hall only,42,3,1,0
+242,Feb 2026,Midwest,Small private,Dining hall + events,34,2,8,1
+243,Nov 2025,South-central,Large public,Dining hall + events,0,5,6,1
+244,Nov 2025,Northeast,Community college,Dining hall + events,78,4,2,0
+245,Aug 2026,South-central,Small private,Food-bank partner,93,2,8,1
+246,May 2026,Southeast,Large public,Dining hall only,38,4,5,1
+247,Feb 2025,Southeast,Large public,Dining hall + events,24,2,4,0
+248,Apr 2025,Southeast,Regional university,Dining hall only,48,7,6,1
+249,Dec 2025,Southeast,Small private,Dining hall + events,38,5,5,1
+250,Oct 2025,West,Small private,Dining hall only,82,3,7,1
+251,Sep 2025,Southeast,Community college,Food-bank partner,24,2,4,0
+252,May 2025,West,Community college,Food-bank partner,62,3,8,0
+253,Dec 2026,Southeast,Small private,Dining hall + events,20,2,4,1
+254,Nov 2026,Southeast,Large public,Food-bank partner,2,4,0,0
+255,Apr 2026,Southeast,Regional university,Dining hall only,31,2,7,0
+256,Nov 2025,Southeast,Small private,Dining hall only,101,7,1,1
+257,May 2026,West,Community college,Dining hall + events,61,4,0,1
+258,Jan 2025,Northeast,Large public,Dining hall only,42,4,7,1
+259,Dec 2026,Northeast,Large public,Dining hall + events,25,3,11,1
+260,Feb 2025,Northeast,Large public,Dining hall only,23,3,1,1
+261,Oct 2025,Northeast,Regional university,Dining hall only,32,1,4,1
+262,Apr 2026,South-central,Community college,Dining hall + events,91,3,3,1
+263,Jul 2026,Midwest,Regional university,Dining hall only,56,0,3,1
+264,Jul 2025,West,Regional university,Dining hall only,0,4,4,0
+265,Jun 2026,West,Large public,Food-bank partner,31,5,8,1
+266,Oct 2026,Northeast,Large public,Food-bank partner,48,2,3,1
+267,Sep 2025,Northeast,Large public,Dining hall only,11,3,5,0
+268,Dec 2025,West,Small private,Dining hall + events,27,2,6,1
+269,May 2026,Northeast,Regional university,Dining hall + events,70,5,3,1
+270,Feb 2026,West,Regional university,Dining hall only,23,5,2,1
+271,Mar 2026,Southeast,Large public,Dining hall only,39,4,4,1
+272,Mar 2026,Northeast,Small private,Dining hall only,46,1,1,0
+273,Apr 2026,West,Large public,Food-bank partner,72,5,6,1
+274,Aug 2026,South-central,Small private,Dining hall + events,61,6,5,1
+275,May 2025,Southeast,Regional university,Dining hall only,92,4,6,0
+276,Jan 2026,West,Small private,Dining hall only,24,6,3,1
+277,Oct 2025,Midwest,Regional university,Dining hall + events,52,3,7,1
+278,Jan 2025,Southeast,Large public,Dining hall + events,50,3,4,1
+279,Feb 2025,Northeast,Community college,Dining hall only,69,6,2,1
+280,Aug 2026,Southeast,Small private,Dining hall only,0,5,1,0
+281,Mar 2025,South-central,Large public,Dining hall + events,31,2,7,1
+282,Aug 2026,Northeast,Small private,Dining hall only,46,6,8,1
+283,Mar 2025,Southeast,Small private,Food-bank partner,31,6,6,1
+284,Mar 2025,Midwest,Regional university,Dining hall only,0,1,4,1
+285,May 2025,Northeast,Large public,Dining hall only,8,2,8,0
+286,Apr 2026,West,Large public,Food-bank partner,50,3,2,1
+287,May 2025,South-central,Community college,Dining hall + events,70,3,7,1
+288,May 2025,South-central,Community college,Food-bank partner,17,5,6,1
+289,May 2025,West,Regional university,Dining hall + events,50,3,2,0
+290,Dec 2025,Northeast,Large public,Dining hall only,17,2,5,1
+291,Aug 2026,West,Large public,Dining hall only,29,2,4,0
+292,Sep 2025,Southeast,Community college,Dining hall + events,9,5,5,0
+293,Aug 2025,South-central,Community college,Dining hall only,13,5,3,1
+294,Sep 2026,Northeast,Small private,Dining hall only,78,4,3,1
+295,Jun 2025,Southeast,Small private,Dining hall + events,39,4,4,1
+296,Sep 2025,South-central,Large public,Food-bank partner,23,1,6,0
+297,Oct 2025,Midwest,Large public,Food-bank partner,59,5,0,1
+298,Dec 2026,Northeast,Small private,Food-bank partner,27,5,1,1
+299,Nov 2026,Northeast,Community college,Dining hall only,57,5,2,1
+300,Dec 2026,Northeast,Community college,Dining hall + events,39,2,4,0
+301,Jul 2026,Midwest,Regional university,Dining hall only,49,8,4,1
+302,Apr 2026,South-central,Small private,Dining hall only,16,6,5,1
+303,Aug 2026,Midwest,Regional university,Dining hall only,47,5,3,1
+304,May 2026,Northeast,Large public,Dining hall only,48,3,3,0
+305,Sep 2026,West,Large public,Food-bank partner,63,3,7,1
+306,Apr 2025,Midwest,Large public,Dining hall + events,68,5,5,1
+307,Dec 2026,West,Small private,Food-bank partner,25,5,3,1
+308,Apr 2025,West,Regional university,Dining hall only,63,8,4,1
+309,Jun 2025,Northeast,Large public,Dining hall + events,21,6,3,0
+310,Jul 2025,South-central,Large public,Food-bank partner,36,0,2,1
+311,Jun 2025,Northeast,Large public,Dining hall + events,58,3,7,1
+312,Dec 2025,Southeast,Large public,Dining hall + events,32,2,1,0
+313,Apr 2025,Midwest,Community college,Food-bank partner,42,3,8,0
+314,Oct 2025,Southeast,Regional university,Dining hall + events,44,2,3,1
+315,Jul 2026,Midwest,Community college,Dining hall only,47,2,5,1
+316,May 2025,Southeast,Large public,Food-bank partner,22,1,2,0
+317,Aug 2025,Midwest,Small private,Dining hall only,62,0,4,0
+318,Sep 2026,Midwest,Community college,Dining hall + events,6,3,7,0
+319,Jun 2026,Northeast,Large public,Dining hall only,1,6,6,1
+320,Mar 2025,Southeast,Large public,Dining hall + events,68,3,6,1
+321,Feb 2025,Northeast,Regional university,Dining hall only,35,3,7,1
+322,Sep 2025,South-central,Large public,Dining hall only,21,2,4,0
+323,Aug 2025,Midwest,Regional university,Dining hall only,0,4,6,0
+324,Sep 2026,Midwest,Large public,Food-bank partner,65,3,7,1
+325,Feb 2026,Northeast,Regional university,Food-bank partner,0,6,1,0
+326,Nov 2026,South-central,Large public,Dining hall only,11,4,2,0
+327,Apr 2025,Southeast,Large public,Dining hall only,69,4,5,1
+328,May 2026,Midwest,Large public,Dining hall + events,82,5,7,1
+329,Sep 2025,South-central,Small private,Dining hall only,8,4,5,1
+330,Oct 2025,South-central,Community college,Food-bank partner,38,5,3,1
+331,Jan 2026,South-central,Large public,Dining hall + events,65,4,5,1
+332,Jul 2026,Northeast,Large public,Food-bank partner,1,7,0,1
+333,Aug 2025,West,Large public,Dining hall only,70,2,7,0
+334,Nov 2026,Northeast,Large public,Dining hall only,0,4,4,1
+335,Jul 2025,West,Small private,Dining hall only,37,4,0,1
+336,Jan 2025,West,Small private,Dining hall + events,36,2,2,0
+337,Aug 2026,Southeast,Large public,Dining hall only,46,4,6,1
+338,May 2025,West,Small private,Dining hall only,70,7,4,1
+339,Feb 2026,Northeast,Large public,Dining hall + events,6,0,6,1
+340,Oct 2025,Southeast,Community college,Dining hall only,0,4,4,0
+341,Sep 2026,Southeast,Large public,Dining hall only,53,3,5,1
+342,Mar 2025,Midwest,Small private,Dining hall + events,83,2,4,1
+343,Feb 2026,Northeast,Community college,Dining hall + events,15,3,3,1
+344,Sep 2025,Midwest,Large public,Dining hall + events,0,4,4,0
+345,Apr 2025,South-central,Small private,Dining hall only,30,6,1,1
+346,Aug 2026,Northeast,Large public,Dining hall only,89,3,5,1
+347,Nov 2025,Northeast,Regional university,Food-bank partner,0,4,5,1
+348,Feb 2025,Northeast,Large public,Dining hall + events,48,4,6,1
+349,Jul 2026,West,Large public,Dining hall + events,64,5,4,1
+350,Apr 2025,Midwest,Large public,Dining hall only,10,3,3,1
+351,Nov 2025,South-central,Large public,Food-bank partner,44,3,5,1
+352,Feb 2025,Northeast,Large public,Food-bank partner,23,4,1,1
+353,Mar 2026,West,Small private,Food-bank partner,0,4,6,1
+354,Apr 2025,Northeast,Community college,Dining hall only,17,4,6,0
+355,Jul 2026,Northeast,Regional university,Dining hall + events,65,5,3,1
+356,Mar 2025,Midwest,Small private,Dining hall only,38,5,2,1
+357,May 2026,Southeast,Small private,Dining hall only,59,0,4,1
+358,Apr 2026,West,Large public,Food-bank partner,43,8,0,1
+359,Mar 2026,Southeast,Large public,Food-bank partner,4,5,4,1
+360,Aug 2026,Northeast,Small private,Food-bank partner,31,0,7,1
+361,Oct 2026,Northeast,Community college,Dining hall + events,9,6,8,0
+362,May 2025,Southeast,Small private,Dining hall only,9,5,0,1
+363,Jan 2026,Northeast,Small private,Dining hall only,10,2,3,0
+364,Oct 2026,Northeast,Regional university,Dining hall + events,33,2,5,1
+365,Jan 2025,Northeast,Regional university,Dining hall + events,28,3,8,1
+366,Dec 2026,West,Community college,Dining hall + events,24,3,6,1
+367,Jun 2025,Northeast,Community college,Dining hall only,74,6,1,1
+368,Apr 2026,West,Regional university,Food-bank partner,18,1,1,0
+369,Jan 2026,Northeast,Small private,Dining hall only,56,8,0,1
+370,Feb 2026,Midwest,Large public,Dining hall + events,49,7,5,1
+371,Jun 2025,South-central,Small private,Food-bank partner,52,2,1,1
+372,Nov 2025,Southeast,Large public,Dining hall only,45,1,7,1
+373,Sep 2026,Midwest,Community college,Dining hall only,90,4,5,1
+374,Mar 2026,Southeast,Small private,Dining hall only,18,4,4,1
+375,May 2026,Midwest,Large public,Dining hall only,10,6,0,0
+376,Jun 2025,Northeast,Small private,Food-bank partner,36,4,7,1
+377,May 2026,Midwest,Small private,Dining hall only,0,6,3,1
+378,Dec 2025,Southeast,Regional university,Dining hall only,70,2,6,1
+379,Jun 2026,West,Large public,Food-bank partner,31,5,5,1
+380,Oct 2026,Southeast,Community college,Dining hall + events,58,4,4,1
+381,Aug 2026,Southeast,Small private,Dining hall only,45,0,1,1
+382,Aug 2026,West,Large public,Dining hall + events,78,1,1,1
+383,Apr 2026,Northeast,Small private,Food-bank partner,8,3,8,1
+384,Mar 2025,Midwest,Large public,Food-bank partner,17,5,4,1
+385,May 2025,Northeast,Large public,Dining hall + events,49,3,8,0
+386,Aug 2025,Southeast,Small private,Dining hall only,34,2,4,1
+387,Feb 2025,Northeast,Community college,Dining hall + events,29,5,6,1
+388,Feb 2025,Northeast,Small private,Dining hall only,6,3,7,1
+389,May 2025,South-central,Small private,Dining hall + events,15,4,3,1
+390,May 2025,Northeast,Small private,Dining hall + events,49,3,10,1
+391,Dec 2025,South-central,Community college,Dining hall only,6,10,6,1
+392,Mar 2026,Northeast,Small private,Dining hall only,9,4,8,0
+393,Sep 2025,Midwest,Small private,Dining hall only,18,6,6,1
+394,Jul 2026,South-central,Large public,Dining hall only,79,4,6,1
+395,Apr 2025,Midwest,Community college,Dining hall only,33,4,5,0
+396,Jul 2026,Midwest,Large public,Dining hall + events,55,4,2,0
+397,Jan 2025,Southeast,Small private,Dining hall only,34,6,4,0
+398,Mar 2025,West,Large public,Dining hall only,62,3,5,1
+399,Jul 2026,West,Large public,Dining hall only,80,1,2,1
+400,Jul 2026,Midwest,Large public,Dining hall only,26,6,4,1
+401,Aug 2026,South-central,Large public,Dining hall only,6,5,2,1
+402,Nov 2025,Northeast,Large public,Dining hall only,25,3,4,0
+403,Dec 2025,Northeast,Regional university,Dining hall only,51,5,1,1
+404,Oct 2026,Northeast,Regional university,Dining hall + events,14,5,8,1
+405,Feb 2026,Southeast,Community college,Dining hall only,56,5,5,1
+406,Nov 2026,Southeast,Small private,Dining hall + events,33,5,0,1
+407,Jun 2026,Midwest,Large public,Dining hall + events,50,4,1,1
+408,May 2026,Midwest,Small private,Dining hall + events,54,3,2,1
+409,Nov 2026,West,Large public,Dining hall only,5,3,4,1
+410,May 2025,Southeast,Small private,Dining hall only,60,6,3,1
+411,Jul 2025,Northeast,Small private,Dining hall only,75,6,6,1
+412,Jan 2025,South-central,Large public,Food-bank partner,67,4,4,1
+413,Sep 2025,Southeast,Large public,Food-bank partner,26,6,3,1
+414,Sep 2025,Southeast,Large public,Dining hall only,25,4,5,0
+415,Jan 2026,Midwest,Regional university,Food-bank partner,42,6,2,1
+416,Apr 2026,Midwest,Small private,Dining hall only,36,7,4,1
+417,Dec 2025,West,Community college,Dining hall + events,23,5,6,1
+418,Dec 2026,Midwest,Community college,Dining hall only,48,3,0,1
+419,Jun 2026,Midwest,Regional university,Dining hall + events,39,4,4,1
+420,Oct 2025,South-central,Small private,Dining hall only,4,3,0,1
+421,Mar 2026,Southeast,Small private,Dining hall only,41,4,4,0
+422,Jan 2025,South-central,Large public,Dining hall only,52,3,6,1
+423,Jul 2026,South-central,Regional university,Dining hall only,44,4,2,1
+424,Jun 2025,South-central,Large public,Dining hall only,5,1,5,1
+425,Nov 2025,Southeast,Community college,Dining hall only,34,1,1,0
+426,Dec 2026,West,Large public,Food-bank partner,16,4,3,0
+427,Nov 2025,Southeast,Large public,Dining hall only,37,4,5,1
+428,Jun 2026,Northeast,Large public,Food-bank partner,18,1,5,0
+429,Aug 2025,West,Small private,Dining hall + events,73,4,9,1
+430,May 2026,Northeast,Large public,Dining hall only,49,4,6,1
+431,Dec 2025,West,Small private,Dining hall + events,46,4,0,1
+432,Jun 2026,West,Regional university,Food-bank partner,43,2,3,1
+433,Apr 2026,Midwest,Large public,Food-bank partner,7,5,2,1
+434,Dec 2025,South-central,Large public,Dining hall only,53,4,7,1
+435,Dec 2026,Northeast,Large public,Dining hall only,34,3,5,1
+436,Apr 2025,Southeast,Large public,Dining hall + events,28,3,3,1
+437,Mar 2026,Northeast,Small private,Food-bank partner,28,0,4,1
+438,Sep 2026,South-central,Community college,Dining hall only,20,4,7,0
+439,Mar 2026,South-central,Small private,Dining hall + events,46,3,6,1
+440,Sep 2026,Midwest,Small private,Dining hall + events,48,3,5,1
+441,Mar 2025,Northeast,Large public,Dining hall only,35,6,5,1
+442,May 2025,West,Large public,Dining hall only,0,3,3,0
+443,Dec 2026,West,Large public,Dining hall only,30,1,3,1
+444,Apr 2025,Southeast,Small private,Dining hall only,23,3,6,1
+445,Jan 2026,South-central,Community college,Dining hall only,63,5,7,1
+446,Feb 2026,Northeast,Large public,Dining hall only,21,2,5,0
+447,Mar 2025,Southeast,Large public,Dining hall only,0,4,5,0
+448,Feb 2026,Midwest,Small private,Food-bank partner,53,4,5,1
+449,Jun 2025,South-central,Small private,Food-bank partner,14,5,5,0
+450,Dec 2026,Midwest,Large public,Dining hall only,6,3,6,0
+451,Dec 2026,Northeast,Large public,Dining hall only,0,3,2,1
+452,Apr 2026,West,Regional university,Dining hall + events,61,0,0,1
+453,Jul 2026,South-central,Small private,Dining hall only,35,4,7,1
+454,Jul 2026,Midwest,Large public,Dining hall only,26,6,6,1
+455,Jul 2025,Southeast,Regional university,Food-bank partner,23,3,7,1
+456,Feb 2025,Southeast,Large public,Dining hall only,79,5,4,1
+457,Jan 2026,West,Large public,Dining hall only,48,7,4,1
+458,Dec 2025,West,Community college,Dining hall + events,42,0,9,0
+459,Aug 2026,Northeast,Community college,Dining hall only,41,5,4,0
+460,Feb 2025,West,Community college,Dining hall only,49,6,5,1
+461,Oct 2025,Southeast,Large public,Dining hall only,72,4,10,1
+462,Mar 2025,South-central,Community college,Food-bank partner,39,3,7,0
+463,Sep 2026,Northeast,Large public,Dining hall only,85,1,3,1
+464,Oct 2025,Midwest,Regional university,Food-bank partner,10,1,3,1
+465,Jan 2026,West,Small private,Dining hall + events,45,2,6,1
+466,Oct 2025,Northeast,Large public,Dining hall + events,48,4,2,1
+467,Dec 2025,Midwest,Large public,Dining hall + events,30,1,8,1
+468,Sep 2025,West,Community college,Dining hall only,76,1,7,1
+469,Mar 2025,West,Regional university,Food-bank partner,64,0,2,1
+470,Feb 2026,South-central,Community college,Dining hall + events,58,6,7,1
+471,Mar 2025,Northeast,Small private,Dining hall + events,25,3,10,1
+472,Jul 2026,West,Small private,Dining hall + events,23,3,2,1
+473,Mar 2025,West,Small private,Food-bank partner,28,1,3,1
+474,Aug 2026,Northeast,Regional university,Dining hall only,90,8,1,1
+475,Dec 2025,Southeast,Large public,Dining hall + events,41,3,2,1
+476,Apr 2026,Midwest,Community college,Dining hall only,52,7,3,1
+477,Sep 2025,Southeast,Large public,Dining hall + events,50,6,4,1
+478,Jun 2026,Northeast,Large public,Food-bank partner,39,5,0,1
+479,Sep 2025,South-central,Regional university,Dining hall + events,18,6,3,1
+480,Mar 2025,West,Small private,Dining hall + events,20,6,8,1
+481,Dec 2025,South-central,Community college,Dining hall only,98,7,5,1
+482,Sep 2026,West,Large public,Dining hall + events,24,5,7,1
+483,Dec 2026,Southeast,Large public,Food-bank partner,43,4,4,1
+484,Feb 2026,West,Large public,Dining hall only,35,2,4,1
+485,Feb 2026,Southeast,Large public,Dining hall + events,45,2,6,1
+486,Oct 2026,Northeast,Small private,Dining hall + events,48,3,2,1
+487,Oct 2025,West,Small private,Dining hall + events,0,3,1,1
+488,Sep 2025,Midwest,Small private,Dining hall only,24,7,2,1
+489,Oct 2026,South-central,Small private,Dining hall + events,0,7,1,1
+490,Aug 2025,West,Small private,Dining hall only,0,6,4,1
+491,Dec 2025,Northeast,Regional university,Dining hall + events,26,4,6,0
+492,Aug 2025,Southeast,Regional university,Dining hall only,9,6,3,1
+493,Nov 2026,Southeast,Regional university,Dining hall only,41,6,3,0
+494,Nov 2026,Northeast,Large public,Food-bank partner,75,3,3,1
+495,Feb 2025,Southeast,Large public,Dining hall + events,15,2,7,1
+496,Oct 2025,Southeast,Regional university,Dining hall only,25,5,0,1
+497,Jan 2025,Midwest,Community college,Food-bank partner,25,4,3,0
+498,Sep 2026,West,Large public,Dining hall + events,0,10,0,1
+499,Sep 2025,Midwest,Large public,Food-bank partner,18,3,5,1
+500,May 2026,Southeast,Large public,Dining hall only,59,5,5,1
+501,Nov 2026,Southeast,Community college,Dining hall only,37,3,3,0
+502,Jan 2026,South-central,Community college,Dining hall + events,71,4,6,1
+503,Oct 2025,Midwest,Large public,Dining hall + events,46,5,6,1
+504,Jul 2026,Midwest,Small private,Dining hall only,57,4,2,1
+505,Nov 2026,West,Small private,Dining hall only,68,4,3,1
+506,May 2025,West,Large public,Dining hall only,35,9,3,1
+507,Apr 2025,West,Small private,Dining hall only,6,2,1,0
+508,Jul 2026,Northeast,Large public,Dining hall only,59,5,6,1
+509,Sep 2026,Midwest,Large public,Dining hall + events,54,4,0,1
+510,Jun 2026,Northeast,Community college,Dining hall only,48,2,10,0
+511,Sep 2025,South-central,Small private,Dining hall only,95,1,4,1
+512,Feb 2026,South-central,Regional university,Food-bank partner,20,7,2,1
+513,Jun 2026,South-central,Large public,Dining hall only,89,6,6,1
+514,Mar 2026,Midwest,Large public,Dining hall only,15,7,2,1
+515,Jul 2026,Southeast,Large public,Dining hall only,22,4,4,1
+516,Aug 2025,Midwest,Large public,Dining hall only,48,3,7,1
+517,Jun 2026,Southeast,Regional university,Food-bank partner,59,4,6,1
+518,Dec 2026,West,Small private,Food-bank partner,52,3,2,1
+519,Jan 2026,Midwest,Small private,Food-bank partner,63,3,5,1
+520,Jan 2025,Northeast,Small private,Food-bank partner,37,4,2,1
+521,Feb 2025,South-central,Community college,Dining hall + events,43,5,1,1
+522,Jan 2025,Midwest,Regional university,Dining hall only,2,6,4,1
+523,May 2026,South-central,Large public,Dining hall + events,58,0,6,1
+524,May 2026,Southeast,Community college,Dining hall + events,27,4,4,1
+525,Nov 2026,Midwest,Large public,Dining hall only,6,2,3,1
+526,Aug 2026,South-central,Regional university,Dining hall + events,2,4,6,1
+527,Dec 2026,South-central,Large public,Dining hall + events,10,6,5,1
+528,Aug 2026,Southeast,Large public,Dining hall only,118,7,7,1
+529,Nov 2025,Southeast,Regional university,Dining hall only,38,3,0,1
+530,Jun 2026,Northeast,Large public,Dining hall + events,57,6,5,1
+531,Dec 2025,South-central,Community college,Food-bank partner,17,7,2,0
+532,Nov 2026,Midwest,Large public,Dining hall only,54,5,4,1
+533,Oct 2026,West,Small private,Food-bank partner,17,6,4,1
+534,Apr 2026,West,Large public,Dining hall + events,49,7,5,1
+535,Jan 2025,West,Large public,Food-bank partner,75,2,0,1
+536,Feb 2025,West,Small private,Dining hall only,49,5,6,1
+537,Nov 2025,Midwest,Community college,Dining hall only,81,7,0,1
+538,Nov 2025,West,Large public,Dining hall only,24,1,5,1
+539,Feb 2025,South-central,Large public,Dining hall only,47,4,6,1
+540,May 2026,Northeast,Small private,Dining hall only,49,1,5,1
+541,Apr 2025,Southeast,Large public,Dining hall only,86,2,5,1
+542,Oct 2025,Northeast,Regional university,Dining hall + events,92,3,3,1
+543,Jun 2026,Southeast,Large public,Dining hall only,31,4,3,1
+544,Jul 2025,West,Large public,Dining hall only,39,8,6,1
+545,Jan 2026,Northeast,Large public,Dining hall only,64,5,4,1
+546,Dec 2025,West,Small private,Dining hall + events,34,4,3,1
+547,Sep 2025,Southeast,Large public,Dining hall only,74,5,10,1
+548,Mar 2026,Midwest,Large public,Food-bank partner,30,5,8,1
+549,May 2026,West,Small private,Dining hall + events,60,2,5,1
+550,Dec 2026,Northeast,Large public,Dining hall only,33,4,3,1
+551,Sep 2025,West,Large public,Dining hall only,6,3,2,0
+552,Dec 2025,South-central,Large public,Dining hall + events,103,7,4,1
+553,Nov 2025,Midwest,Small private,Dining hall + events,32,5,3,1
+554,May 2025,South-central,Large public,Food-bank partner,69,3,4,1
+555,Apr 2025,Northeast,Community college,Dining hall + events,6,4,5,1
+556,Dec 2026,West,Large public,Dining hall + events,90,4,2,1
+557,Nov 2025,Northeast,Small private,Dining hall only,64,2,8,0
+558,Jun 2025,Midwest,Large public,Dining hall only,38,3,7,1
+559,Aug 2026,West,Large public,Dining hall only,67,2,4,1
+560,Nov 2026,Midwest,Regional university,Dining hall + events,13,2,4,1
+561,Jun 2026,Southeast,Large public,Food-bank partner,52,4,4,0
+562,Apr 2025,South-central,Regional university,Dining hall only,28,2,0,0
+563,Oct 2025,Midwest,Small private,Dining hall only,52,4,0,1
+564,Apr 2025,Midwest,Small private,Food-bank partner,42,6,6,1
+565,Oct 2026,West,Large public,Dining hall only,0,2,4,0
+566,Dec 2026,Northeast,Small private,Food-bank partner,34,6,8,1
+567,Jul 2025,West,Small private,Dining hall only,48,2,4,1
+568,Oct 2025,West,Large public,Dining hall + events,22,1,3,1
+569,Nov 2025,West,Community college,Dining hall only,81,6,3,1
+570,Oct 2025,South-central,Small private,Dining hall + events,63,5,3,1
+571,Mar 2025,Southeast,Large public,Food-bank partner,42,1,1,1
+572,Oct 2025,Northeast,Large public,Dining hall + events,58,1,5,1
+573,Apr 2025,Southeast,Large public,Food-bank partner,23,0,5,0
+574,Mar 2025,Northeast,Community college,Dining hall only,51,4,3,1
+575,Jun 2026,South-central,Large public,Dining hall only,20,3,1,1
+576,Sep 2026,Midwest,Community college,Dining hall + events,46,0,3,0
+577,Dec 2025,Southeast,Community college,Dining hall only,44,4,2,1
+578,Aug 2025,West,Small private,Dining hall + events,28,2,1,0
+579,Feb 2026,South-central,Large public,Dining hall only,43,5,6,1
+580,Aug 2025,South-central,Large public,Dining hall + events,61,5,3,1
+581,Mar 2026,Northeast,Small private,Dining hall only,39,2,0,1
+582,Dec 2025,Southeast,Small private,Food-bank partner,48,3,3,1
+583,May 2025,Northeast,Small private,Dining hall only,8,3,4,1
+584,Aug 2026,West,Small private,Dining hall + events,18,4,0,0
+585,Apr 2026,Southeast,Large public,Food-bank partner,36,7,1,1
+586,Nov 2025,South-central,Large public,Dining hall only,19,2,5,1
+587,Aug 2026,Northeast,Small private,Food-bank partner,56,2,7,0
+588,Mar 2025,South-central,Small private,Dining hall only,56,1,4,1
+589,Oct 2026,Southeast,Regional university,Dining hall only,46,4,6,1
+590,Jun 2026,Midwest,Regional university,Food-bank partner,55,5,5,0
+591,Nov 2026,Northeast,Community college,Dining hall + events,51,2,7,1
+592,May 2026,Northeast,Large public,Dining hall only,57,7,7,1
+593,Dec 2026,Midwest,Small private,Dining hall + events,28,5,3,1
+594,Nov 2026,Southeast,Small private,Dining hall + events,3,4,3,1
+595,Nov 2025,Northeast,Community college,Dining hall only,46,6,4,1
+596,Aug 2025,West,Regional university,Dining hall only,37,6,0,1
+597,Nov 2026,South-central,Large public,Food-bank partner,29,1,5,1
+598,Apr 2026,Midwest,Large public,Food-bank partner,44,4,4,1
+599,Apr 2026,Midwest,Small private,Dining hall only,39,8,3,1
+600,Feb 2026,Northeast,Large public,Dining hall only,9,2,3,0
+601,Feb 2025,Midwest,Regional university,Dining hall + events,59,5,6,1
+602,Jan 2025,South-central,Small private,Dining hall only,33,0,4,0
+603,Jan 2025,South-central,Small private,Food-bank partner,31,0,2,0
+604,May 2025,Southeast,Regional university,Dining hall + events,78,3,0,1
+605,Oct 2025,Midwest,Small private,Dining hall only,16,3,5,1
+606,Oct 2025,Northeast,Large public,Dining hall only,24,2,2,1
+607,May 2026,South-central,Large public,Dining hall only,38,4,5,1
+608,Nov 2026,Northeast,Large public,Dining hall only,63,2,2,1
+609,Oct 2026,West,Community college,Dining hall + events,48,3,3,1
+610,Dec 2025,Northeast,Large public,Dining hall + events,40,4,3,1
+611,Sep 2026,South-central,Regional university,Dining hall only,15,3,1,0
+612,Aug 2026,Southeast,Small private,Dining hall only,7,4,4,1
+613,Feb 2025,Northeast,Large public,Dining hall only,73,5,7,1
+614,May 2026,Southeast,Small private,Food-bank partner,14,4,5,0
+615,Oct 2025,Northeast,Small private,Dining hall only,55,6,5,0
+616,Dec 2025,Midwest,Community college,Food-bank partner,62,3,6,0
+617,Apr 2026,West,Large public,Dining hall only,52,4,4,1
+618,Oct 2025,Southeast,Large public,Food-bank partner,57,2,7,1
+619,Jun 2026,Northeast,Large public,Dining hall only,56,5,0,1
+620,Nov 2025,West,Large public,Food-bank partner,1,1,6,0
+621,Oct 2025,Southeast,Small private,Dining hall only,43,5,1,0
+622,Sep 2025,West,Large public,Dining hall only,40,4,2,0
+623,Mar 2026,Northeast,Large public,Dining hall only,56,2,5,1
+624,Oct 2025,Northeast,Small private,Dining hall + events,31,6,4,1
+625,Sep 2026,West,Large public,Dining hall only,71,6,8,1
+626,Mar 2025,West,Large public,Dining hall only,45,4,5,1
+627,Apr 2026,Midwest,Regional university,Dining hall only,23,3,3,1
+628,Aug 2025,Northeast,Large public,Dining hall + events,10,4,5,1
+629,Feb 2026,Midwest,Large public,Food-bank partner,82,8,6,1
+630,Jun 2026,Northeast,Regional university,Dining hall only,0,2,5,0
+631,Jul 2026,Southeast,Regional university,Dining hall + events,53,2,4,1
+632,Jul 2025,Southeast,Regional university,Dining hall only,89,4,3,1
+633,Aug 2025,Midwest,Community college,Dining hall only,24,7,4,0
+634,Feb 2026,South-central,Large public,Dining hall only,64,7,6,1
+635,Mar 2025,Northeast,Community college,Dining hall only,51,3,0,0
+636,Jul 2025,Northeast,Small private,Food-bank partner,63,8,3,1
+637,Jun 2026,Northeast,Large public,Dining hall only,16,3,3,1
+638,Jan 2026,Northeast,Large public,Dining hall only,33,4,6,1
+639,Aug 2025,Southeast,Small private,Dining hall only,22,3,5,1
+640,Mar 2025,West,Large public,Food-bank partner,46,4,3,1
+641,May 2026,Northeast,Large public,Dining hall only,68,4,3,1
+642,Oct 2026,Northeast,Large public,Dining hall + events,40,3,6,1
+643,Dec 2026,Midwest,Community college,Dining hall only,0,7,0,1
+644,May 2026,Northeast,Large public,Dining hall + events,52,1,4,1
+645,Feb 2026,Midwest,Large public,Dining hall only,67,3,6,1
+646,Mar 2026,Northeast,Community college,Dining hall only,0,0,0,0
+647,Feb 2025,Midwest,Small private,Dining hall only,40,2,6,0
+648,Mar 2026,Midwest,Large public,Dining hall + events,39,3,3,1
+649,Mar 2025,West,Large public,Dining hall only,0,3,5,1
+650,Apr 2025,West,Regional university,Dining hall only,44,4,4,1
+651,Nov 2025,South-central,Small private,Dining hall only,76,3,1,1
+652,Sep 2026,Northeast,Large public,Dining hall + events,28,8,3,1
+653,Sep 2026,Northeast,Large public,Dining hall only,43,4,1,1
+654,Jan 2026,West,Small private,Dining hall + events,50,4,4,1
+655,Jan 2026,Midwest,Large public,Dining hall + events,63,6,3,0
+656,Mar 2025,Northeast,Large public,Food-bank partner,39,3,5,1
+657,Apr 2025,West,Small private,Food-bank partner,4,4,6,0
+658,Apr 2025,Midwest,Small private,Dining hall + events,48,6,7,1
+659,Mar 2026,Southeast,Large public,Food-bank partner,84,2,3,1
+660,Apr 2025,Northeast,Large public,Food-bank partner,61,6,3,1
+661,Apr 2026,Southeast,Small private,Dining hall only,51,5,1,1
+662,Apr 2026,South-central,Large public,Dining hall + events,44,2,3,1
+663,Feb 2026,Southeast,Large public,Dining hall only,27,4,5,1
+664,Aug 2025,Northeast,Regional university,Dining hall + events,39,3,5,1
+665,May 2025,South-central,Large public,Dining hall + events,40,5,5,1
+666,Oct 2025,West,Small private,Dining hall only,54,6,2,1
+667,Aug 2026,South-central,Small private,Food-bank partner,63,5,3,1
+668,Nov 2026,West,Large public,Food-bank partner,75,6,0,1
+669,Apr 2025,South-central,Large public,Dining hall + events,31,5,5,1
+670,Dec 2026,Midwest,Regional university,Dining hall + events,37,0,5,1
+671,Jul 2026,Southeast,Large public,Dining hall only,36,3,6,0
+672,Mar 2026,Midwest,Small private,Dining hall only,25,2,4,1
+673,Mar 2025,Northeast,Large public,Dining hall only,8,8,8,1
+674,Mar 2025,Midwest,Small private,Dining hall + events,12,3,4,1
+675,Sep 2026,South-central,Regional university,Dining hall + events,32,5,5,1
+676,Sep 2025,Northeast,Regional university,Dining hall only,27,0,6,0
+677,Oct 2025,Midwest,Large public,Dining hall only,17,9,5,1
+678,Nov 2026,Northeast,Small private,Dining hall + events,79,1,8,1
+679,Aug 2026,Southeast,Large public,Dining hall only,58,5,5,1
+680,Apr 2025,Southeast,Small private,Dining hall + events,32,5,2,1
+681,May 2026,Southeast,Small private,Dining hall only,21,6,2,1
+682,Dec 2026,Northeast,Large public,Food-bank partner,27,3,6,1
+683,Mar 2025,West,Small private,Dining hall only,5,2,4,0
+684,Feb 2025,Midwest,Large public,Dining hall + events,40,6,0,0
+685,Aug 2026,Northeast,Community college,Food-bank partner,19,5,2,0
+686,Nov 2026,Midwest,Regional university,Dining hall only,94,5,1,1
+687,Jul 2025,Midwest,Regional university,Dining hall only,57,5,5,1
+688,Mar 2026,Midwest,Community college,Dining hall only,15,7,5,1
+689,Jan 2025,Northeast,Large public,Dining hall + events,43,3,6,1
+690,Feb 2025,West,Large public,Food-bank partner,32,5,2,1
+691,Jun 2025,Northeast,Large public,Dining hall only,57,3,2,1
+692,Feb 2025,West,Regional university,Dining hall + events,45,3,4,1
+693,Sep 2025,Northeast,Large public,Food-bank partner,90,2,6,1
+694,Jul 2026,Midwest,Large public,Dining hall + events,1,2,2,1
+695,Dec 2026,West,Large public,Dining hall only,46,3,3,0
+696,Mar 2026,Midwest,Small private,Dining hall only,15,3,3,1
+697,Jun 2026,Southeast,Large public,Food-bank partner,17,4,0,1
+698,Dec 2026,West,Large public,Dining hall + events,47,2,3,0
+699,Jan 2025,Northeast,Large public,Dining hall + events,70,6,4,0
+700,Jun 2026,West,Small private,Dining hall + events,21,6,1,1
